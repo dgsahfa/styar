@@ -1,0 +1,30 @@
+[
+  {
+    "messageId": "1533097796478173194",
+    "userId": "1450162622124261438",
+    "amount": 68.5,
+    "currency": "PLN",
+    "type": "legit_check",
+    "description": "BLIK TO LTC",
+    "channelId": "1531472720603254803",
+    "moderatorId": null,
+    "createdAt": "2026-08-01T13:03:18.260Z",
+    "status": "confirmed",
+    "confirmedAt": "2026-08-01T13:03:18.260Z",
+    "source": "legit_live"
+  },
+  {
+    "messageId": "1533231314801787051",
+    "userId": "1064637464066662541",
+    "amount": 53,
+    "currency": "PLN",
+    "type": "legit_check",
+    "description": "BLIK TO PAYPAL",
+    "channelId": "1531472720603254803",
+    "moderatorId": null,
+    "createdAt": "2026-08-01T21:53:51.509Z",
+    "status": "confirmed",
+    "confirmedAt": "2026-08-01T21:53:51.509Z",
+    "source": "legit_live"
+  }
+]

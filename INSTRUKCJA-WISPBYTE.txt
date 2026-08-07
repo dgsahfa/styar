@@ -1,0 +1,19 @@
+FLASH SHOP — CZYSTA INSTALACJA NA WISPBYTE
+
+1. Przed czyszczeniem skopiuj zawartość obecnego pliku .env.
+2. Usuń pliki z /home/container. Nie usuwaj kanałów ani wiadomości na Discordzie.
+3. Wgraj ZIP i rozpakuj go bezpośrednio do /home/container.
+4. Utwórz plik .env na podstawie .env.example i wstaw TOKEN.
+5. Nie wgrywaj folderu node_modules. Hosting utworzy go poleceniem npm ci.
+6. Uruchom serwer.
+
+Prawidłowy układ po rozpakowaniu:
+/home/container/index.js
+/home/container/package.json
+/home/container/package-lock.json
+/home/container/data/*.json
+/home/container/assets/*
+/home/container/.env
+
+Jeśli pojawi się ENOSPC, hosting nadal nie ma wolnego miejsca. Usuń stare ZIP-y,
+kopie node_modules i logi albo zwiększ limit dysku, a następnie uruchom serwer ponownie.

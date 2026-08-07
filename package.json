@@ -1,0 +1,16 @@
+{
+  "name": "flash-shop-bot",
+  "version": "1.0.0",
+  "description": "Discord bot Flash Shop",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node -e \"console.log('Paczka produkcyjna: testy nie są uruchamiane na serwerze.')\"",
+    "check": "node --check index.js"
+  },
+  "author": "Flash Shop",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "14.26.3"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "legitCount": 2,
+  "legitCounterChannelId": "1531472720603254803",
+  "legitCounterChannelPrefix": "│✅・legitˑcheck→",
+  "customerPanelChannelId": "1531472721064624174",
+  "panelMessages": {
+    "1531472721064624168:legit_yes": "1531817263328657610",
+    "1531472720192082074:rules-panel-v9": "1531817256143683725",
+    "1531472721366487123:calc_type": "1531817255438913567",
+    "1531472720603254796:vaultcord-verification": "1531817254222565388",
+    "1531472721366487122:show_rates": "1531817254847647957",
+    "1531472721064624174:customer-panel": "1531817255065747692",
+    "1531472721064624176:price-list": "1531817255787167805",
+    "1531472720603254803:legit-instruction": "1533968279817814047",
+    "1531472721064624169:wystaw_opinie": "1534590536118173878"
+  },
+  "reactionLegitPoll": {
+    "version": 2,
+    "yesVotes": 6,
+    "noVotes": 1,
+    "userVotes": {
+      "1367768195167031403": "yes",
+      "1385688661470744748": "yes",
+      "1450162622124261438": "yes",
+      "1279536181675032717": "yes",
+      "1064637464066662541": "yes"
+    },
+    "updatedAt": "2026-08-01T21:53:34.435Z"
+  },
+  "legitCounterDesiredName": "│✅・legitˑcheck→2",
+  "_dataMigrations": {
+    "legacyMergeVersion": 3
+  }
+}
